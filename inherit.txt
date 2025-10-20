@@ -1,0 +1,5 @@
+Code Reusability:
+Inheritance allows a child class to automatically gain all the properties and behaviors of its parent class. This prevents developers from having to write the same initialization or utility code multiple times across different, related classes.
+
+Creating a Type Hierarchy:
+Inheritance defines an is-a relationship. This allows you to treat objects of a child class as if they were objects of the parent class. This is critical for polymorphism, enabling functions to accept a generic Base Shape object and operate correctly on any subclass (like Circle) without knowing its specific type

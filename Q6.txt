@@ -1,0 +1,12 @@
+Does the change inside increment_int_a change the variable a after the function call?
+Answer: No.
+
+Does the change inside increment_int_b change the variable b after the function call?
+Answer: Yes.
+
+If they differ, answer why? if not why not?
+Answer: They differ due to Python's handling of mutable versus immutable data types.
+
+The integer 'a' is an immutable type. When increment_int_a is called, 'a' is passed by reference, but when the line 'someval += 1' executes, Python creates a new integer object. The original variable 'a' is still pointing to the old object (value 32).
+
+The dictionary 'b' is a mutable type. When increment_int_b is called, the function receives a reference to the dictionary object itself. The line 'someval['32'] += 1' modifies the content of the dictionary in place, so the change is visible through the original variable 'b'.
